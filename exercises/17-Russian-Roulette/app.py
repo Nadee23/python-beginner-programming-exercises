@@ -9,7 +9,7 @@ def spin_chamber():
 # ❌ ⬆ DON'T CHANGE THE CODE ABOVE ⬆ ❌
 def fire_gun():
 	# ✅ ↓ your code here ↓ ✅
-	return None
+	return "You are dead!" if bullet_position == spin_chamber() else "Keep playing!"
 
 
 print(fire_gun())
